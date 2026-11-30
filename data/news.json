@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "policy": [
   {
    "date": "2026-11-24",
@@ -21,6 +21,13 @@
    "detail": "Minutes of the Oct 27\u201328 FOMC meeting showed some officials favored a quarter-point increase and a few called the decision to hold a close call. Some participants said market expectations of a December increase were broadly in line with their own views.",
    "impact": "Signals a rate hike is on the table at the Dec 9 meeting, which can keep upward pressure on mortgage rates in the weeks ahead.",
    "source": "Federal Reserve / InvestmentNews"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "FHA to screen for delinquent child support",
+   "detail": "HUD announced that FHA Connection will link to Treasury's Do Not Pay portal so lenders are automatically flagged when an FHA applicant has delinquent child support or federal non-tax debt. Flagged borrowers are ineligible for FHA-insured loans until the debt is resolved; the check starts March 18, 2027.",
+   "impact": "FHA buyers with past-due child support or federal debt will need to resolve it before closing on an FHA loan starting in March; other borrowers see no change.",
+   "source": "HUD"
   },
   {
    "date": "2026-11-12",
@@ -49,13 +56,6 @@
    "detail": "The FOMC kept the federal funds target range at 3.75\u20134.00% in a 10\u20132 vote; Lisa Cook and Beth Hammack dissented in favor of a quarter-point hike. Next decision is Dec 9.",
    "impact": "No new upward push on borrowing costs from this meeting; mortgage rates still track inflation data and bond yields.",
    "source": "Federal Reserve / CNN"
-  },
-  {
-   "date": "2026-10-22",
-   "title": "New housing executive order signed",
-   "detail": "\u201cDecreasing Housing Costs for the American People\u201d: FHFA pilot to cancel mortgage insurance once equity is met at current value (future loans), makes the refi title-insurance waiver permanent, creates a manufactured-housing task force, and tells VA and USDA to lower their loan rates.",
-   "impact": "Mostly helps refis and FHA/VA/USDA borrowers; little near-term effect on Marin price points.",
-   "source": "White House / Reuters"
   }
  ],
  "calendar": [
