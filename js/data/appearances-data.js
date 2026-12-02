@@ -24,21 +24,11 @@ const APPEARANCES = [
   {
     type: "Open House",
     title: "Open House with Nathan Irving",
-    address: "24 Cottage Lane",
+    address: "117 Carib Isle",
     city: "Novato, CA",
-    start: "2026-11-14T14:00:00-08:00",
-    end: "2026-11-14T16:00:00-08:00",
-    note: "Hamilton Cottages, a 62+ community. Guest parking on the right as you enter Cottage Lane.",
-    link: ""
-  },
-  {
-    type: "Open House",
-    title: "Open House with Nathan Irving",
-    address: "24 Cottage Lane",
-    city: "Novato, CA",
-    start: "2026-11-15T14:00:00-08:00",
-    end: "2026-11-15T16:00:00-08:00",
-    note: "Hamilton Cottages, a 62+ community. Guest parking on the right as you enter Cottage Lane.",
+    start: "2026-12-06T14:00:00-08:00",
+    end: "2026-12-06T16:00:00-08:00",
+    note: "",
     link: ""
   }
 ];
