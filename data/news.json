@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "policy": [
+  {
+   "date": "2026-12-02",
+   "title": "HUD, USDA and VA sign housing coordination pact",
+   "detail": "HUD, USDA and the VA signed a memorandum of understanding to coordinate their federal housing programs and share housing research and market data. HUD said the agreement carries out Section 801 of the 21st Century ROAD to Housing Act.",
+   "impact": "No immediate change to FHA, USDA or VA loan terms for buyers or sellers; it sets up closer coordination among the agencies behind those loan programs.",
+   "source": "HUD"
+  },
   {
    "date": "2026-11-24",
    "title": "FHFA approves FICO 10T for Fannie and Freddie",
@@ -49,13 +56,6 @@
    "detail": "The House passed H.R. 9237, the Take Care of America's Veterans Act, by voice vote. It would raise the VA streamline-refinance (IRRRL) funding fee from 0.5% to 1.42% and the VA loan assumption fee from 0.5% to 1%; it still needs Senate passage.",
    "impact": "If enacted, VA borrowers who refinance or assume a VA loan would pay more at closing; standard purchase-loan fee rates would stay as they are.",
    "source": "HousingWire / Military Times / NAR"
-  },
-  {
-   "date": "2026-10-28",
-   "title": "Fed holds rates steady",
-   "detail": "The FOMC kept the federal funds target range at 3.75\u20134.00% in a 10\u20132 vote; Lisa Cook and Beth Hammack dissented in favor of a quarter-point hike. Next decision is Dec 9.",
-   "impact": "No new upward push on borrowing costs from this meeting; mortgage rates still track inflation data and bond yields.",
-   "source": "Federal Reserve / CNN"
   }
  ],
  "calendar": [
