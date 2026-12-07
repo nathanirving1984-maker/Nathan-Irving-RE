@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "policy": [
+  {
+   "date": "2026-12-04",
+   "title": "FHA sets 2027 loan limits",
+   "detail": "HUD's FHA announced 2027 forward-mortgage limits for one-unit homes ranging from $556,010 in lower-cost areas to $1,283,100 in high-cost areas, and raised the HECM reverse-mortgage maximum claim amount to $1,283,100 from $1,249,125. The limits apply to case numbers assigned on or after January 1, 2027.",
+   "impact": "FHA buyers in high-cost counties like those in the Bay Area can borrow somewhat more with an FHA loan starting in January.",
+   "source": "HUD"
+  },
   {
    "date": "2026-12-03",
    "title": "HUD opens fair housing probes of 28 colleges",
@@ -49,13 +56,6 @@
    "detail": "HUD published a final rule requiring every household member in public housing and Section 8 programs to verify U.S. citizenship or eligible immigration status, ending ongoing prorated aid for mixed-status families. It takes effect Dec. 14, with existing mixed-status tenants given until mid-March 2027.",
    "impact": "Mainly affects assisted renters and housing agencies; voucher landlords are not asked to verify status and should keep working through their housing authority.",
    "source": "HUD / Federal Register / NAR"
-  },
-  {
-   "date": "2026-11-12",
-   "title": "Fed trims 2027 rate decisions to seven",
-   "detail": "The Fed released a tentative 2027 calendar: eight FOMC meetings, but the October meeting becomes a strategy session with no rate decision, and the usual December meeting moves to mid-November (Nov 16\u201317).",
-   "impact": "Fewer scheduled points next year when the Fed can change rates, so each decision and the data between them may carry more weight for mortgage rates.",
-   "source": "Federal Reserve / Scotsman Guide"
   }
  ],
  "calendar": [
