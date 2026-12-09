@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "policy": [
+  {
+   "date": "2026-12-09",
+   "title": "Fed raises rates a quarter point",
+   "detail": "The Federal Reserve raised its federal funds target range by 0.25 percentage point to 4.00%\u20134.25% in a 12\u20130 vote, citing inflation that remains above its 2% goal. It is the Fed's second increase of 2026, following a September hike and an October hold.",
+   "impact": "Higher short-term rates tend to keep mortgage and HELOC rates elevated, so buyers may see little near-term relief in borrowing costs.",
+   "source": "Fox Business / NPR"
+  },
   {
    "date": "2026-12-04",
    "title": "FHA sets 2027 loan limits",
@@ -49,30 +56,13 @@
    "detail": "HUD announced that FHA Connection will link to Treasury's Do Not Pay portal so lenders are automatically flagged when an FHA applicant has delinquent child support or federal non-tax debt. Flagged borrowers are ineligible for FHA-insured loans until the debt is resolved; the check starts March 18, 2027.",
    "impact": "FHA buyers with past-due child support or federal debt will need to resolve it before closing on an FHA loan starting in March; other borrowers see no change.",
    "source": "HUD"
-  },
-  {
-   "date": "2026-11-12",
-   "title": "HUD finalizes rental-aid status verification rule",
-   "detail": "HUD published a final rule requiring every household member in public housing and Section 8 programs to verify U.S. citizenship or eligible immigration status, ending ongoing prorated aid for mixed-status families. It takes effect Dec. 14, with existing mixed-status tenants given until mid-March 2027.",
-   "impact": "Mainly affects assisted renters and housing agencies; voucher landlords are not asked to verify status and should keep working through their housing authority.",
-   "source": "HUD / Federal Register / NAR"
   }
  ],
  "calendar": [
   {
-   "date": "2026-12-09",
-   "event": "November existing-home sales (NAR)",
-   "why": "Closed-sales pace heading into year end."
-  },
-  {
-   "date": "2026-12-09",
-   "event": "Fed rate decision (2:00 PM ET)",
-   "why": "Last decision of 2026; the Fed's rate path feeds into mortgage rates."
-  },
-  {
    "date": "2026-12-10",
    "event": "November CPI",
-   "why": "Latest inflation read, the day after the Fed decides."
+   "why": "Latest inflation read, the day after the Fed's rate hike."
   },
   {
    "date": "2026-12-10",
@@ -88,6 +78,16 @@
    "date": "2026-12-17",
    "event": "Freddie Mac weekly rates",
    "why": "Weekly 30-yr / 15-yr mortgage rate average."
+  },
+  {
+   "date": "2027-01-12",
+   "event": "December existing-home sales (NAR)",
+   "why": "Closed-sales pace to finish 2026."
+  },
+  {
+   "date": "2027-01-13",
+   "event": "December CPI",
+   "why": "Inflation read ahead of the Jan 26\u201327 Fed meeting."
   }
  ]
 }
