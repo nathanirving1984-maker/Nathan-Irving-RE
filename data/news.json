@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "policy": [
   {
    "date": "2026-12-09",
@@ -60,16 +60,6 @@
  ],
  "calendar": [
   {
-   "date": "2026-12-10",
-   "event": "November CPI",
-   "why": "Latest inflation read, the day after the Fed's rate hike."
-  },
-  {
-   "date": "2026-12-10",
-   "event": "Freddie Mac weekly rates",
-   "why": "Weekly mortgage-rate average, the first read after the Fed decision."
-  },
-  {
    "date": "2026-12-17",
    "event": "November housing starts (Census) & pending home sales (NAR)",
    "why": "New-supply trend and a read on contracts signed."
@@ -78,6 +68,16 @@
    "date": "2026-12-17",
    "event": "Freddie Mac weekly rates",
    "why": "Weekly 30-yr / 15-yr mortgage rate average."
+  },
+  {
+   "date": "2026-12-24",
+   "event": "Freddie Mac weekly rates",
+   "why": "Christmas Eve read on the 30-yr / 15-yr average."
+  },
+  {
+   "date": "2026-12-31",
+   "event": "Freddie Mac weekly rates",
+   "why": "Final weekly mortgage-rate average of 2026."
   },
   {
    "date": "2027-01-12",
