@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "policy": [
+  {
+   "date": "2026-12-15",
+   "title": "HUD probes bank over race-based lending",
+   "detail": "HUD opened a Fair Housing Act investigation into whether SouthState Bank sets mortgage availability, pricing or terms based on race or national origin. The probe focuses on the bank's $1.5 billion lending commitment for historically underserved borrowers and communities.",
+   "impact": "No change to mortgage rules or loan terms for buyers or sellers; it signals federal scrutiny of lender programs that target specific communities.",
+   "source": "HUD"
+  },
   {
    "date": "2026-12-09",
    "title": "Fed raises rates a quarter point",
@@ -42,13 +49,6 @@
    "detail": "FHFA set the 2027 baseline conforming loan limit for one-unit homes at $855,400, up $22,650 (2.72%) from 2026, based on its house price index. The ceiling in designated high-cost areas rises to $1,283,100, 150% of the baseline.",
    "impact": "Buyers can borrow somewhat more with a Fannie Mae or Freddie Mac loan before needing jumbo financing, which matters in high-cost counties like those in the Bay Area.",
    "source": "FHFA / HousingWire"
-  },
-  {
-   "date": "2026-11-18",
-   "title": "Fed minutes show October hike was debated",
-   "detail": "Minutes of the Oct 27\u201328 FOMC meeting showed some officials favored a quarter-point increase and a few called the decision to hold a close call. Some participants said market expectations of a December increase were broadly in line with their own views.",
-   "impact": "Signals a rate hike is on the table at the Dec 9 meeting, which can keep upward pressure on mortgage rates in the weeks ahead.",
-   "source": "Federal Reserve / InvestmentNews"
   },
   {
    "date": "2026-11-18",
