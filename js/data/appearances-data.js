@@ -24,10 +24,10 @@ const APPEARANCES = [
   {
     type: "Open House",
     title: "Open House with Nathan Irving",
-    address: "117 Carib Isle",
+    address: "117 Caribe Isle",
     city: "Novato, CA",
-    start: "2026-12-06T14:00:00-08:00",
-    end: "2026-12-06T16:00:00-08:00",
+    start: "2026-12-20T14:00:00-08:00",
+    end: "2026-12-20T16:00:00-08:00",
     note: "",
     link: ""
   }
