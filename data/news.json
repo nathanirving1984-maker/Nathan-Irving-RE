@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "policy": [
+  {
+   "date": "2026-12-16",
+   "title": "HUD suspends manufactured-home installer",
+   "detail": "Under its Manufactured Home Installation Program, HUD suspended an installer's license for at least 12 months and an inspector's authority for at least six months after finding foundation, anchoring, drainage and electrical deficiencies in eight New Jersey homes. HUD called them the program's first enforcement actions of this kind.",
+   "impact": "No change to mortgage rules or home prices; it signals closer federal oversight of how manufactured homes are installed and inspected.",
+   "source": "HUD"
+  },
   {
    "date": "2026-12-15",
    "title": "HUD probes bank over race-based lending",
@@ -49,26 +56,9 @@
    "detail": "FHFA set the 2027 baseline conforming loan limit for one-unit homes at $855,400, up $22,650 (2.72%) from 2026, based on its house price index. The ceiling in designated high-cost areas rises to $1,283,100, 150% of the baseline.",
    "impact": "Buyers can borrow somewhat more with a Fannie Mae or Freddie Mac loan before needing jumbo financing, which matters in high-cost counties like those in the Bay Area.",
    "source": "FHFA / HousingWire"
-  },
-  {
-   "date": "2026-11-18",
-   "title": "FHA to screen for delinquent child support",
-   "detail": "HUD announced that FHA Connection will link to Treasury's Do Not Pay portal so lenders are automatically flagged when an FHA applicant has delinquent child support or federal non-tax debt. Flagged borrowers are ineligible for FHA-insured loans until the debt is resolved; the check starts March 18, 2027.",
-   "impact": "FHA buyers with past-due child support or federal debt will need to resolve it before closing on an FHA loan starting in March; other borrowers see no change.",
-   "source": "HUD"
   }
  ],
  "calendar": [
-  {
-   "date": "2026-12-17",
-   "event": "November housing starts (Census) & pending home sales (NAR)",
-   "why": "New-supply trend and a read on contracts signed."
-  },
-  {
-   "date": "2026-12-17",
-   "event": "Freddie Mac weekly rates",
-   "why": "Weekly 30-yr / 15-yr mortgage rate average."
-  },
   {
    "date": "2026-12-24",
    "event": "Freddie Mac weekly rates",
@@ -88,6 +78,16 @@
    "date": "2027-01-13",
    "event": "December CPI",
    "why": "Inflation read ahead of the Jan 26\u201327 Fed meeting."
+  },
+  {
+   "date": "2027-01-19",
+   "event": "December pending home sales (NAR)",
+   "why": "Contracts signed, a lead on early-2027 closings."
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Fed rate decision (2:00 PM ET)",
+   "why": "First Fed decision of 2027; sets the tone for borrowing costs."
   }
  ]
 }
