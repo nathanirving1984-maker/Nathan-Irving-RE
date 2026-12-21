@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "policy": [
   {
    "date": "2026-12-16",
@@ -65,11 +65,6 @@
    "why": "Christmas Eve read on the 30-yr / 15-yr average."
   },
   {
-   "date": "2026-12-31",
-   "event": "Freddie Mac weekly rates",
-   "why": "Final weekly mortgage-rate average of 2026."
-  },
-  {
    "date": "2027-01-12",
    "event": "December existing-home sales (NAR)",
    "why": "Closed-sales pace to finish 2026."
@@ -83,6 +78,11 @@
    "date": "2027-01-19",
    "event": "December pending home sales (NAR)",
    "why": "Contracts signed, a lead on early-2027 closings."
+  },
+  {
+   "date": "2027-01-20",
+   "event": "December housing starts (Census)",
+   "why": "New-construction pace, a signal for future housing supply."
   },
   {
    "date": "2027-01-27",
