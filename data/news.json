@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "policy": [
+  {
+   "date": "2026-12-20",
+   "title": "Senate confirms new FHA commissioner",
+   "detail": "The Senate confirmed Matt Jones as HUD Assistant Secretary for Housing and FHA Commissioner in a 50\u201347 en bloc vote that also confirmed HUD's new chief financial officer and inspector general. Jones had been HUD's deputy assistant secretary for single-family housing since March 2025.",
+   "impact": "No immediate change to FHA loan terms; it puts a confirmed leader in charge of the FHA mortgage program used by many first-time buyers.",
+   "source": "HUD / Scotsman Guide / National Mortgage News"
+  },
   {
    "date": "2026-12-16",
    "title": "HUD suspends manufactured-home installer",
@@ -42,13 +49,6 @@
    "detail": "HUD, USDA and the VA signed a memorandum of understanding to coordinate their federal housing programs and share housing research and market data. HUD said the agreement carries out Section 801 of the 21st Century ROAD to Housing Act.",
    "impact": "No immediate change to FHA, USDA or VA loan terms for buyers or sellers; it sets up closer coordination among the agencies behind those loan programs.",
    "source": "HUD"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "FHFA approves FICO 10T for Fannie and Freddie",
-   "detail": "FHFA approved FICO 10T for loans sold to Fannie Mae and Freddie Mac and published an implementation roadmap, with a pilot planned for December 2027 and Classic FICO set to be retired by September 2028.",
-   "impact": "Little change for buyers today; over the next two years lenders will move to a newer credit score that also weighs payment trends, which may shift some borrowers' scores and pricing.",
-   "source": "FHFA / HousingWire / Scotsman Guide"
   },
   {
    "date": "2026-11-24",
