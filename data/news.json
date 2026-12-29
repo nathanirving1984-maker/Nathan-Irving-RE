@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "policy": [
+  {
+   "date": "2026-12-28",
+   "title": "HUD takes homelessness grant case to Supreme Court",
+   "detail": "HUD asked the Supreme Court to review a First Circuit decision that denied it emergency relief in litigation over its Continuum of Care homelessness grants. HUD says court rulings are holding up more than $4 billion in awards under its new funding notice.",
+   "impact": "No change to mortgage rules, loan terms or home prices; it concerns how federal homelessness grants are awarded.",
+   "source": "HUD"
+  },
   {
    "date": "2026-12-20",
    "title": "Senate confirms new FHA commissioner",
@@ -49,13 +56,6 @@
    "detail": "HUD, USDA and the VA signed a memorandum of understanding to coordinate their federal housing programs and share housing research and market data. HUD said the agreement carries out Section 801 of the 21st Century ROAD to Housing Act.",
    "impact": "No immediate change to FHA, USDA or VA loan terms for buyers or sellers; it sets up closer coordination among the agencies behind those loan programs.",
    "source": "HUD"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "FHFA raises 2027 conforming loan limit",
-   "detail": "FHFA set the 2027 baseline conforming loan limit for one-unit homes at $855,400, up $22,650 (2.72%) from 2026, based on its house price index. The ceiling in designated high-cost areas rises to $1,283,100, 150% of the baseline.",
-   "impact": "Buyers can borrow somewhat more with a Fannie Mae or Freddie Mac loan before needing jumbo financing, which matters in high-cost counties like those in the Bay Area.",
-   "source": "FHFA / HousingWire"
   }
  ],
  "calendar": [
