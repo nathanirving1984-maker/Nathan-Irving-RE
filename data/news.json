@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "policy": [
+  {
+   "date": "2026-12-28",
+   "title": "HUD returns Kansas housing authority to local control",
+   "detail": "HUD lifted its Substantial Default determination for the Manhattan Housing Authority in Manhattan, Kansas, and returned the agency to local control. HUD said the authority had recovered and come back into compliance with federal public housing standards.",
+   "impact": "No change to mortgage rules, loan terms or home prices; it concerns oversight of one local public housing agency.",
+   "source": "HUD"
+  },
   {
    "date": "2026-12-28",
    "title": "HUD takes homelessness grant case to Supreme Court",
@@ -48,13 +55,6 @@
    "title": "HUD opens fair housing probes of 28 colleges",
    "detail": "HUD opened Fair Housing Act investigations into 28 colleges and universities over student housing policies and programs it said may be race-based. The list includes Stanford, UC Berkeley and several other California campuses.",
    "impact": "No change for home buyers, sellers or mortgage terms; it concerns campus and student housing practices.",
-   "source": "HUD"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "HUD, USDA and VA sign housing coordination pact",
-   "detail": "HUD, USDA and the VA signed a memorandum of understanding to coordinate their federal housing programs and share housing research and market data. HUD said the agreement carries out Section 801 of the 21st Century ROAD to Housing Act.",
-   "impact": "No immediate change to FHA, USDA or VA loan terms for buyers or sellers; it sets up closer coordination among the agencies behind those loan programs.",
    "source": "HUD"
   }
  ],
