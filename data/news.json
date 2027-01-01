@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "policy": [
   {
    "date": "2026-12-28",
@@ -60,9 +60,9 @@
  ],
  "calendar": [
   {
-   "date": "2026-12-31",
+   "date": "2027-01-07",
    "event": "Freddie Mac weekly rates",
-   "why": "Year-end read on the 30-yr / 15-yr average."
+   "why": "First weekly read on 30-yr / 15-yr averages of 2027."
   },
   {
    "date": "2027-01-12",
